@@ -1,0 +1,9 @@
+# HFET | WarmU.World | source-fingerprint: 10717fe1e935464fa5b8e6311fab47c9
+PySide6-Essentials==6.10.3
+shiboken6==6.10.3
+sherpa-onnx==1.13.8
+sherpa-onnx-core==1.13.8
+pypinyin==0.55.0
+jieba==0.42.1
+imageio-ffmpeg==0.6.0
+numpy==2.5.5

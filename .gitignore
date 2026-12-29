@@ -1,0 +1,41 @@
+# Local settings, scripts, recordings and speech-model files
+/个人设置/
+/录像/
+录制保护文件/
+/assets/models/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.m4v
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.pcm
+
+# Local Python, builds and checks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/builds/
+/build/
+/dist/
+/check-output/
+/package-check.json
+*.log
+
+# Credentials and machine-specific files
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+.DS_Store
+Thumbs.db
